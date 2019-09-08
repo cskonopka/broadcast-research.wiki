@@ -1,18 +1,17 @@
-1. Generation
-2. Analysis
+## 2 Types
+1. Generation -> *Programs used to generate new content sources (i.e. .png, .jpg, .gif)*
+2. Analysis -> *Programs that use FFprobe or ImageMagick to create analysis files (.csv) based various source content.
 
 ### Generation Programs
 
 #### *png-recursion.go*
 Create a .png file from an edit (.mp4 source) using FFmpeg and the palettegen filter.
-
 <p align="center">
   <img width="80%" height="80%" src="https://i.ibb.co/p0zLPmC/demo-png-recursion.gif"/>
 </p>
 
 #### *gif-recursion.go*
 Use the .png file and the .mp4 source to create a new .gif file using FFmpeg.
-
 <p align="center">
   <img width="80%" height="80%" src="https://i.ibb.co/qx8HYZY/demo-gif-recursion.gif"/>
 </p>
@@ -25,8 +24,7 @@ Extract individual frames as .jpg files from the .mp4 source using FFmpeg.
 
 Example output of frame extraction to dedicated jpg directory.
 <p align="center">
-  <img width="80%" height="80%" src="https://i.ibb.co/zhxGL42/demo-jpg-output.png
-"/>
+  <img width="80%" height="80%" src="https://i.ibb.co/zhxGL42/demo-jpg-output.png"/>
 </p>
 
 ### Analysis Programs
