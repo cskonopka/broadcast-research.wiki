@@ -1,6 +1,5 @@
 ## FFprobe Data
 ```
-Data collected using
 Filename	
 FolderDate	
 Folder Month	
