@@ -12,7 +12,7 @@ A RMB, or "Recall Marble", is an abstract recording of a recent life experience.
   <img height="50%" width="50%" src="https://github.com/user-attachments/assets/c3101f91-d80a-4ec1-8b8d-78d9914b8df2"/>
 </h3>
 
-## LEGEND
+## PROCESS LEGEND
 
 | PROCESS | DESCRIPTION                                |
 | ---------- | ----------------------------------- |
